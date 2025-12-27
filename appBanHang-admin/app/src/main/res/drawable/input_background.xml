@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFFFFF"/> <!-- màu nền trắng -->
+    <corners android:radius="12dp"/> <!-- bo tròn góc -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+    <elevation android:height="4dp"/> <!-- chỉ có tác dụng trên Android 9 trở lên -->
+</shape>
